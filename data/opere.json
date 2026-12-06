@@ -1696,5 +1696,116 @@
 ],
 "n": 128,
 "testo": "Born in the sea off Naples in 1950, Parthenope crosses decades of the city's beauty and decay. Sorrentino films Naples the way he films his heroine: sunlit, theatrical, always slightly out of reach. Cinematography by Daria D'Antonio."
+},
+{
+"id": "41b020c80f5281c99b6ae9bfb457ef96",
+"titolo": "E-1027",
+"autore": "Eileen Gray, Jean Badovici",
+"anno": "1926–1929",
+"disciplina": "Architettura",
+"data": "2026-11-25",
+"img": [
+"e-1027-01",
+"e-1027-02",
+"e-1027-03",
+"e-1027-04",
+"e-1027-05"
+],
+"n": 129,
+"testo": "A white house on the rocks above the Mediterranean, designed by Gray down to the last piece of furniture. The name is a code: E for Eileen, 10 for J, 2 for B, 7 for G. Years later Le Corbusier painted murals on its walls, uninvited."
+},
+{
+"id": "41b020c80f5281e1a736c4765822696a",
+"titolo": "Caccia notturna",
+"autore": "Paolo Uccello",
+"anno": "c. 1470",
+"disciplina": "Arte",
+"data": "2026-11-27",
+"img": [
+"caccia-notturna-01"
+],
+"n": 130,
+"testo": "Hunters, horses and dogs run in perfect perspective toward a single vanishing point lost in the dark of the forest. One of the last works of a painter obsessed with geometry, on a panel less than two metres wide."
+},
+{
+"id": "41b020c80f5281c0ae55e31971d53aac",
+"titolo": "Bus Stops in Armenia",
+"autore": "Ursula Schulz-Dornburg",
+"anno": "1997–2004",
+"disciplina": "Fotografia",
+"data": "2026-11-30",
+"img": [
+"bus-stops-in-armenia-01",
+"bus-stops-in-armenia-02",
+"bus-stops-in-armenia-03",
+"bus-stops-in-armenia-04",
+"bus-stops-in-armenia-05",
+"bus-stops-in-armenia-06",
+"bus-stops-in-armenia-07",
+"bus-stops-in-armenia-08",
+"bus-stops-in-armenia-09",
+"bus-stops-in-armenia-10",
+"bus-stops-in-armenia-11",
+"bus-stops-in-armenia-12",
+"bus-stops-in-armenia-13",
+"bus-stops-in-armenia-14",
+"bus-stops-in-armenia-15",
+"bus-stops-in-armenia-16",
+"bus-stops-in-armenia-17"
+],
+"n": 131,
+"testo": "Along the roads of Armenia, Soviet-era bus shelters in concrete and mosaic stand alone in empty landscapes, each one different from the next. The German photographer recorded them over seven years, sometimes with someone waiting."
+},
+{
+"id": "41b020c80f52819e89dffb5f4494b2af",
+"titolo": "La Conica",
+"autore": "Aldo Rossi",
+"anno": "1984",
+"disciplina": "Design",
+"data": "2026-12-02",
+"img": [
+"la-conica-01",
+"la-conica-02",
+"la-conica-03",
+"la-conica-04",
+"la-conica-05",
+"la-conica-06",
+"la-conica-07",
+"la-conica-08"
+],
+"n": 132,
+"testo": "An espresso maker drawn like a piece of architecture: a cone on a cylinder, the same shapes as Rossi's towers and theatres. With it, his idea of the city arrives on the kitchen table."
+},
+{
+"id": "41b020c80f528166bbcfc4954d5133fc",
+"titolo": "Copenhagen Cowboy",
+"autore": "Nicolas Winding Refn",
+"anno": "2022",
+"disciplina": "Cinema",
+"data": "2026-12-04",
+"img": [
+"copenhagen-cowboy-01",
+"copenhagen-cowboy-02",
+"copenhagen-cowboy-03",
+"copenhagen-cowboy-04",
+"copenhagen-cowboy-05",
+"copenhagen-cowboy-06",
+"copenhagen-cowboy-07",
+"copenhagen-cowboy-08",
+"copenhagen-cowboy-09",
+"copenhagen-cowboy-10",
+"copenhagen-cowboy-11",
+"copenhagen-cowboy-12",
+"copenhagen-cowboy-13",
+"copenhagen-cowboy-14",
+"copenhagen-cowboy-15",
+"copenhagen-cowboy-16",
+"copenhagen-cowboy-17",
+"copenhagen-cowboy-18",
+"copenhagen-cowboy-19",
+"copenhagen-cowboy-20"
+],
+"n": 133,
+"testo": "Six episodes. Miu, silent and almost supernatural, moves through Copenhagen's underworld bathed in red and blue neon. Refn uses colour like architecture: every room becomes a lit stage."
 }
 ]
