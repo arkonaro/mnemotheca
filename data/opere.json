@@ -1807,5 +1807,52 @@
 ],
 "n": 133,
 "testo": "Six episodes. Miu, silent and almost supernatural, moves through Copenhagen's underworld bathed in red and blue neon. Refn uses colour like architecture: every room becomes a lit stage."
+},
+{
+"id": "41b020c80f5281989185f8c8d7e3c7a0",
+"titolo": "Pruitt-Igoe",
+"autore": "Minoru Yamasaki",
+"anno": "1954–1972",
+"disciplina": "Architettura",
+"data": "2026-12-06",
+"img": [
+"pruitt-igoe-01",
+"pruitt-igoe-02",
+"pruitt-igoe-03",
+"pruitt-igoe-04",
+"pruitt-igoe-05"
+],
+"n": 134,
+"testo": "33 eleven-storey slabs, almost 3,000 apartments, opened in 1954 and demolished from 1972. Charles Jencks dated the death of modern architecture to the moment the first block came down."
+},
+{
+"id": "420020c80f52816fa737ff4c25fc3cf7",
+"titolo": "Wheatfield – A Confrontation",
+"autore": "Agnes Denes",
+"anno": "1982",
+"disciplina": "Arte",
+"data": "2026-12-08",
+"img": [
+"wheatfield-a-confrontation-01",
+"wheatfield-a-confrontation-02",
+"wheatfield-a-confrontation-03",
+"wheatfield-a-confrontation-04",
+"wheatfield-a-confrontation-05"
+],
+"n": 135,
+"testo": "In the spring of 1982 Denes planted two acres of wheat on a landfill in lower Manhattan, two blocks from Wall Street and facing the World Trade Center. Harvested in August, the field yielded over a thousand pounds of grain. Land worth billions, used to grow bread."
+},
+{
+"id": "427020c80f52810fb694fd69f4650d3b",
+"titolo": "The Flooded Village of Geamăna",
+"autore": "Tamás Dezső",
+"anno": "2011",
+"disciplina": "Fotografia",
+"data": "2026-12-12",
+"img": [
+"the-flooded-village-of-geamana-01"
+],
+"n": 136,
+"testo": "From 1978 the valley of Geamăna, in the Apuseni Mountains, was filled with toxic waste from the Roșia Poieni copper mine; the families were moved out and the village slowly sank. Only the church steeple still rises from the grey sludge. Dezső photographed it for Notes for an Epilogue, his series on post-communist Romania."
 }
 ]
