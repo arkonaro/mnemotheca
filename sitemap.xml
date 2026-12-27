@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mnemotheca.org/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mnemotheca.org/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://mnemotheca.org/1/</loc></url>
   <url><loc>https://mnemotheca.org/2/</loc></url>
   <url><loc>https://mnemotheca.org/3/</loc></url>
@@ -140,4 +140,7 @@
   <url><loc>https://mnemotheca.org/137/</loc></url>
   <url><loc>https://mnemotheca.org/138/</loc></url>
   <url><loc>https://mnemotheca.org/139/</loc></url>
+  <url><loc>https://mnemotheca.org/140/</loc></url>
+  <url><loc>https://mnemotheca.org/141/</loc></url>
+  <url><loc>https://mnemotheca.org/142/</loc></url>
 </urlset>
